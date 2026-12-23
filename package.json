@@ -1,0 +1,15 @@
+{
+  "name": "civgov-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Website for the Government plugin: laws, courts, elections and diplomacy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0"
+  }
+}
